@@ -1,0 +1,23 @@
+.admin-layout {.admin-layout {
+  background-color:  #bdf8c2; /* Light green background for admin area */
+  min-height: 100vh;
+  padding-top: 70px; /* Space for navbar */
+  box-sizing: border-box;
+}
+
+.admin-layout-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+}
+  background-color: #d8fada; /* Light green background for admin area */
+  min-height: 100vh;
+  padding-top: 7px; /* Space for navbar */
+  box-sizing: border-box;
+}
+
+.admin-layout-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+}

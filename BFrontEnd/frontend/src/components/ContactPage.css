@@ -1,0 +1,23 @@
+.contact-container {
+  max-width: 800px;
+  margin: 60px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e293b;
+}
+
+.contact-container h1 {
+  font-size: 2.6rem;
+  margin-bottom: 24px;
+  color: #0f172a;
+}
+
+.contact-container p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 12px;
+}
